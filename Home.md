@@ -1,3 +1,31 @@
-# Welcome to the FestivAR wiki!
+Welcome to the FestivAR wiki!
 
-[Architecture Diagram](https://github.com/SwEnt-FestivAR/FestivAR/wiki/Architecture-Diagram#architecture-diagram)
+## Pitch
+Our app proposes itself as a centralized event maker and manager, allowing to prepare the spaces.
+The main organizers will have the ability to access a map of the location and place elements on it.
+This will allow the association's volunteers to know where every table, marquees and every other structure
+should be placed. Moreover, it allows to schedule events, to dispatch roles between all the volunteers
+and to assign them tasks. A true event manager. As a secondary feature, some parts can be viewable trough an AR simulation.
+
+---
+
+## Split-app model
+We intend to use Firebase cloud service, allowing to handle the management of different accounts containing each user's schedules. The map and information on the event will also be stored with Firebase. This will make each user able to see changes in real time.
+
+---
+
+## Multi-user support
+The multi-user support will be supported by Firebase and using google accounts. This will give each user different permissions to modify or just see the event's layout depending on their given role in the association.
+
+---
+
+## Sensor use
+The camera will be used for the AR preview and navigation in the event.
+The GPS will be used to have better precision in the AR and to access a map of the event.
+The gyroscope will be used for the AR.
+
+---
+
+## Offline mode
+In offline mode, the app will display cached tasks and schedules for the organizers and let them access the event's map. The AR layout will also be cached.
+The app will also be able to load the event from a local file.
