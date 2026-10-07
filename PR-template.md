@@ -1,0 +1,49 @@
+## 📝 Summary
+
+<!-- What does this PR do, and why? -->
+
+<!-- The issues that it closes. -->
+Closes #<!-- issue number -->
+
+## Type of change
+
+- [ ] Feature
+- [ ] Bug fix
+- [ ] Refactor (no behaviour change)
+- [ ] Tests only
+- [ ] Build / CI / dependencies
+- [ ] Documentation / chore
+
+## Files changed
+
+<!-- List the files that were changed, created or deleted. -->
+
+
+## Changes
+
+<!-- List the main changes, grouped by layer. Delete the sections you do not use. -->
+
+
+## 🧪 How to test
+
+<!-- Steps for the reviewer to check the change themselves. -->
+
+1.
+2.
+
+**Tests added or updated:**
+- Unit (`src/test/`):
+- Instrumented (`src/androidTest/`):
+
+## ✅ Done
+
+- [ ] All test pass.
+- [ ] `./gradlew ktfmtCheck` passes
+- [ ] `./gradlew check` is green (unit tests + lint)
+
+## Additional notes
+
+<!-- Anything that needs particular attention. -->
+
+
+This PR contains AI-generated content (Claude Code) and was reviewed by me before posting.
