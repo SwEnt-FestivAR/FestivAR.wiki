@@ -47,3 +47,5 @@
 # PR message advice:
 <!-- What you advise more on the informations given in the PR you lacked maybe of. -->
 
+
+This review contains AI-generated content (Claude Code) and was reviewed by me before posting.
