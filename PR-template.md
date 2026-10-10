@@ -41,6 +41,11 @@ Closes #<!-- issue number -->
 - [ ] `./gradlew ktfmtCheck` passes
 - [ ] `./gradlew check` is green (unit tests + lint)
 
+## Screenshots
+
+<!-- Any visual element you would need to add and that helps vizualize the changes. -->
+
+
 ## Additional notes
 
 <!-- Anything that needs particular attention. -->
