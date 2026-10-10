@@ -46,4 +46,4 @@ Closes #<!-- issue number -->
 <!-- Anything that needs particular attention. -->
 
 
-This PR contains AI-generated content (Claude Code) and was reviewed by me before posting.```
+This PR contains AI-generated content (Claude Code) and was reviewed by me before posting.
