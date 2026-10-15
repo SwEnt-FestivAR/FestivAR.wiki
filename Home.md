@@ -29,3 +29,8 @@ The gyroscope will be used for the AR.
 # Offline mode
 In offline mode, the app will display cached tasks and schedules for the organizers and let them access the event's map. The AR layout will also be cached.
 The app will also be able to load the event from a local file.
+
+---
+
+# Figma (M1)
+[M1 version](https://www.figma.com/design/FR2FGrLHh8KjltNRZPUfCq/FestivAR?version-id=2410566102141975932&node-id=0-1&p=f&viewport=1619%2C403%2C0.13&t=StTiqlcjbYU5XPci-0): the "Userflow" section of the Screens page is the current app. Its prototype starts at Splash.
