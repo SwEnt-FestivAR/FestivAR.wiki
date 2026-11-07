@@ -12,7 +12,7 @@
 - [ ] Edge cases & error handling (exceptions match the interface KDoc)
 - [ ] `ktfmtCheck` / `check` green in CI
 - [ ] Contributors acknowledged (`Co-authored-by` at the top of AI-written files)
-- [ ] Commit messages (imperative, capitalized, ≤ 50 chars titles)
+- [ ] Commit messages follow the convention `type(scope): Description` in 50 characters or less
 
 # 🔴 Blocking
 
@@ -49,4 +49,4 @@
 <!-- What you advise more on the informations given in the PR you lacked maybe of. -->
 
 
-This review contains AI-generated content (Claude Code) and was reviewed by me before posting.
+This review contains AI-generated content (Claude Code/Copilot) and was reviewed by me before posting.
