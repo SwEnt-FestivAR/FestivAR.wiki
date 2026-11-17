@@ -8,6 +8,7 @@ Closes #<!-- issue number -->
 
 ## Type of change
 
+<!-- Tick the relevant boxes and remove the unticked ones. -->
 - [ ] Feature
 - [ ] Bug fix
 - [ ] Refactor (no behaviour change)
