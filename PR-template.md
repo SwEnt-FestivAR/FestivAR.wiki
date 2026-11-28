@@ -39,7 +39,7 @@ Closes #<!-- issue number -->
 
 ## ✅ Done
 
-- [ ] All test pass.
+- [ ] All tests pass.
 - [ ] `./gradlew ktfmtCheck` passes
 - [ ] `./gradlew check` is green (unit tests + lint)
 
