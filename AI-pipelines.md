@@ -1,14 +1,5 @@
 ## Default pipeline for the group
 
-<details open>
-<summary><b>Group pipeline</b></summary>
-<br>
-
-
-
-</details>
-
----
 
 ## Individual pipelines
 
