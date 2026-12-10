@@ -69,8 +69,6 @@ flowchart LR
 Never push, open a PR, comment or merge without my explicit go for that exact content.
 Every new test has a KDoc starting with "Breaks if". Break the production code once,
 see the test turn red, then restore it.
-./gradlew check does not run instrumented tests: when androidTest or Firebase rules
-change, give me the commit SHA and the command, and wait until I say they passed.
 ```
 
 <sub><details><summary>🥚</summary>
