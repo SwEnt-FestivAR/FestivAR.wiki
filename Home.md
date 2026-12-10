@@ -42,6 +42,7 @@ The multi-user support will be supported by Firebase and using google accounts. 
 | 📷 **Camera** | The camera will be used for the AR preview and navigation in the event. |
 | 📍 **GPS** | The GPS will be used to have better precision in the AR and to access a map of the event. |
 | 🧭 **Gyroscope** | The gyroscope will be used for the AR. |
+|  **Microphone** | The microphone will be used, for anyone to say what they want. |
  
 ---
  
