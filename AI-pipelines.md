@@ -27,6 +27,8 @@ Things that went wrong using those "tools" were that it's terrible at covering s
 
 </details>
 
+---
+
 <details>
 <summary><b>Sami</b></summary>
 <br>
@@ -61,9 +63,6 @@ flowchart LR
 - Small commits, tests apart from code, and I read them all. If something is unclear, I ask for an explanation before giving my go.
 - For reviews, the agent only prepares a pending review: I read it and submit it myself.
 
-**💥 What went wrong**
-On a storage rules change (#631), the CI failed twice on instrumented tests (a test method that did not return `Unit`, then emulator URLs being rejected): `./gradlew check` does not run them, so "green" on my machine meant little. Since then, instrumented tests must pass locally before a push, and it is a hard stop in the pipeline: the agent names the commit and the command, I run it, and it waits for "they passed".
-
 **♻️ Reusable rule** (paste it in your `AGENTS.local.md` or `CLAUDE.md`):
 
 ```text
@@ -80,6 +79,8 @@ Co-authored-by: Claude Sonnet 5.5, who also wrote this egg and waited for my go 
 
 </details>
 
+---
+
 <details>
 <summary><b>Salim</b></summary>
 <br>
@@ -87,6 +88,8 @@ Co-authored-by: Claude Sonnet 5.5, who also wrote this egg and waited for my go 
 
 
 </details>
+
+---
 
 <details>
 <summary><b>Youssef</b></summary>
@@ -96,6 +99,8 @@ Co-authored-by: Claude Sonnet 5.5, who also wrote this egg and waited for my go 
 
 </details>
 
+---
+
 <details>
 <summary><b>Yasser</b></summary>
 <br>
@@ -103,6 +108,8 @@ Co-authored-by: Claude Sonnet 5.5, who also wrote this egg and waited for my go 
 
 
 </details>
+
+---
 
 <details>
 <summary><b>Florian</b></summary>
@@ -120,6 +127,8 @@ Things that went wrong using those tools were that it's terrible at covering spe
 
 
 </details>
+
+---
 
 <details>
 <summary><b>Andi</b></summary>
