@@ -83,7 +83,74 @@ Co-authored-by: Claude Sonnet 5.5, who also wrote this egg and waited for my go 
 <summary><b>Salim</b></summary>
 <br>
 
+```mermaid
+flowchart TD
+    A[📋 Issue] --> B{Do I know<br/>what to do?}
+    B -->|yes| C[I start coding<br/>the first step myself]
+    B -->|no| D[💬 Conversation with the AI:<br/>explore the options,<br/>compare the leads]
+    D --> E[🗺️ Step-by-step plan<br/>validated by me]
+    E --> C2[The agent or I<br/>code the first step]
 
+    subgraph LOOP [🔁 For each step]
+        direction TB
+        F[Code the step<br/>me or the agent] --> F2[The agent writes<br/>the step's tests]
+        F2 --> G[Run the impacted tests:<br/>did something else break?]
+        G --> H[🔍 Review by a second agent<br/>session if possible, otherwise<br/>the same one: read all the code,<br/>look for inconsistencies]
+        H --> I{Test results<br/>+ review findings}
+        I -->|problem| F
+        I -->|ok| J[🧩 Global check with<br/>the previous steps:<br/>no new bug, still coherent?]
+        J -->|problem| F
+    end
+
+    C --> F2
+    C2 --> F2
+    J -->|next step| F
+    J -->|all steps done| K[🧪 Widest test run:<br/>all new tests or<br/>whole touched packages]
+    K --> L[✅ Format + ./gradlew check<br/>most often in the same run]
+    L --> M[👀 I read the final diff<br/>and open the PR]
+```
+
+**🗺️ Before coding: plan or go**
+- If I know what to do, I start coding the first step myself.
+- If I don't, I first talk it through with the AI: what the possible leads are, what each one
+  touches (ViewModel, repository, UI), what can go wrong. We end with a **step-by-step plan**
+  that I approve. Each step must be small enough to be tested on its own.
+
+**🔁 One step at a time**
+- The step is coded either by me or by the agent, depending on the step.
+- The tests are always written by the agent, each with its "Breaks if" KDoc.
+- The agent then runs the tests **impacted** by the change, not only the new ones, to check that
+  nothing next to it turned red.
+- A **second agent session** reads the whole change and looks for inconsistencies: naming, MVVM
+  rules, edge cases, things the tests don't see. When a second session isn't possible, the
+  review is done in the same session, as a separate pass.
+- I look at the test results and the review findings together, and we act on them before
+  moving on. A step is only "done" when both are clean.
+
+**🧩 Checking the whole, not just the last piece**
+- From the second step on, the check is not only "does this step work" but also "does it still
+  fit with the previous ones". Bugs often appear **between** steps (a state not reset, a
+  callback that changed meaning, duplicated logic), so each new step is reviewed against
+  everything already done.
+
+**🧪 Final safety net**
+- When all the steps are in, I run as many tests as possible: every new test, and when the
+  change is wide, all the tests of the touched packages.
+- I format only at the end, most often in the same run as `./gradlew check`. I also run the
+  instrumented tests if Firestore code changed.
+- I read the full diff one last time, then open the PR myself.
+
+**✋ What stays mine**
+- The agent asks before each file edit, and I approve or redirect it.
+- Commits, pushes and PRs only happen on my explicit go.
+
+**♻️ Reusable rule** (for your `CLAUDE.md` or `AGENTS.local.md`):
+
+```text
+Work in small steps. After each step: run its tests AND the impacted ones, get a review
+(from a separate session if possible), and check the step against all the previous ones
+before moving on. At the end, run the widest test set possible, then format and check.
+```
 
 </details>
 
