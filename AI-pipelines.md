@@ -161,7 +161,34 @@ before moving on. At the end, run the widest test set possible, then format and 
 <summary><b>Yasser</b></summary>
 <br>
 
+I use **Claude Code** for plan, code, tests and pull request text. Opus 5.5 plans and reviews, Sonnet 5.5 does the mechanical work.
 
+**What the agent gets before it starts**
+- The issue with its acceptance criteria, `AGENTS.md`, the wiki templates (PR, review) and the Figma frame when a screen changes.
+- A few skills of mine: the course rules (MVVM, what a graded test is), a test skill and a pull request skill.
+- Its own git worktree on its own branch, so two tasks never share files. A task with several independent parts gets one builder per part.
+
+**How the work is checked before a pull request**
+- `./gradlew ktfmtCheck check`, then the instrumented tests of the touched package on a local emulator, started headless with the same flags as CI, with the Firebase emulators.
+- Coverage of the new lines only, from the JaCoCo report against `origin/main`. The bar is 95 percent.
+- Tests are tested: each has a "Breaks if" KDoc, the production line is broken once, the test must turn red, then the line is restored. The pull request lists which test failed for which change.
+- A second session that did not write the code reads the diff.
+- All of it runs again on the tree merged with `main` before the push.
+
+**How I stay able to explain every line**
+- One concern per pull request, around 1000 lines at most, tests in their own commits. A bigger feature is cut into stacked pull requests, as the AR areas were (#1454, #1468, #1471).
+- Every pull request text has a "Choices" section, why this and not the other option, and a "Not checked" section. A line without a reason to give there is taken out.
+
+**One thing that went wrong**
+The agent explained a crash of the emulator ("System has crashed") by a lack of memory, and the fixes that followed changed nothing. It was the window of the emulator hanging. Since then the emulator runs headless, and a cause is only written down after a run that shows it. A cause that is only read from a stack trace is said as such in the pull request (#1469).
+
+**Reusable rule** (for your `CLAUDE.md` or `AGENTS.local.md`):
+
+```text
+Before a push: ktfmtCheck, check and the instrumented tests of the touched package pass
+on the tree merged with main. Measure the coverage of the new lines, not of the file.
+End every pull request text with what was NOT checked.
+```
 
 </details>
 
