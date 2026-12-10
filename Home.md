@@ -15,42 +15,59 @@
  
 ## 🎯 Pitch
  
-> Our app proposes itself as a centralized event maker and manager, allowing to prepare the spaces.
-> The main organizers will have the ability to access a map of the location and place elements on it.
-> This will allow the association's volunteers to know where every table, marquees and every other structure
-> should be placed. Moreover, it allows to schedule events, to dispatch roles between all the volunteers
-> and to assign them tasks. A true event manager. As a secondary feature, some parts can be viewable trough an AR simulation.
+FestivAR is an Android app to prepare and run an event with a team of volunteers.
+
+An organizer creates an event and shares its six character code. Volunteers join with the code, and each member has one role in the event. With the right role, members create tasks, take them and mark them done, publish announcements, talk in chats with text, images and voice notes, and attach a voice note to a task. A member deletes one of their own messages by holding it. The forms search a place by name, and a member who may edit a task can also pin it on a map. The map of an event shows the event and the pins of its tasks. Staff and the roles above them open an AR view: it finds the ground through the camera, and a tap on it anchors the layout of the event. Its structures (stages, tents, tables, bars, barriers) stand as boxes at their place, each with its name. With the right role, a member adds or deletes a structure from the AR view. The structures of an event are stored by area, each area with its own layout and anchor, and the AR view shows one area at a time.
+
+Not in the app yet: placing the structures on the map, picking the place of an event on the map, choosing or creating an AR area on screen, and anchoring the AR layout with the GPS instead of a tap.
+
+The app is in English and in French, with a light and a dark theme.
  
 ---
  
 ## ☁️ Split-app model
  
-We intend to use Firebase cloud service, allowing to handle the management of different accounts containing each user's schedules. The map and information on the event will also be stored with Firebase. This will make each user able to see changes in real time.
+The app has no server of its own. It uses three Firebase services and two map services.
+
+- **Firebase Authentication**: the accounts.
+- **Cloud Firestore**: the users, events, tasks, announcements, chats, and the AR areas and structures. The phone keeps a copy of what it read, for the offline mode.
+- **Firebase Storage**: the voice notes and the images (event image, profile picture, chat images).
+- **Google Maps SDK**: the map tiles.
+- **OpenStreetMap Nominatim**: the search of a place by name, in the location field of the forms.
+
+A screen reads its data when it opens or comes back to the front, and the screens of the chats, of the announcements and the list of events read it again when the connection comes back. Only the AR view follows its data live: a structure or an area added by another member shows there at once. Elsewhere, a change made by another member shows the next time the screen reads.
  
 ---
  
 ## 👥 Multi-user support
  
-The multi-user support will be supported by Firebase and using google accounts. This will give each user different permissions to modify or just see the event's layout depending on their given role in the association.
+A user signs in with a Google account, with an email and a password, or as a guest. A guest can join events but cannot create one.
+
+Every member of an event has one role there: visitor, staff, team lead, staff manager, admin or owner. Each role has the rights of the roles below it. A visitor reads the announcements, staff see and take tasks and open the chats and the AR view, a team lead creates tasks and announcements, a staff manager edits the event and changes roles, an admin removes members, and the owner can delete the event. The same user can be owner of one event and visitor of another.
+
+The roles are checked in the app. The Firestore rules do not check them yet (#949).
  
 ---
  
 ## 📡 Sensor use
  
-| | |
-|---|---|
-| 📷 **Camera** | The camera will be used for the AR preview and navigation in the event. |
-| 📍 **GPS** | The GPS will be used to have better precision in the AR and to access a map of the event. |
-| 🧭 **Gyroscope** | The gyroscope will be used for the AR. |
-|  **Microphone** | The microphone will be used, for anyone to say what they want. |
+- **Camera**: the AR view, through ARCore. The app asks for the camera only when AR is opened, and it installs on a phone without ARCore, minus the AR.
+- **Microphone**: recording a voice note, on a task or in a chat.
+- **Compass**: the AR view reads the rotation vector sensor of the phone to turn the layout towards north, and warns when the compass is unsure.
+
+The app asks for no location permission today, so it does not read the GPS: a place is found by its name or pinned by hand on the map. ARCore uses the motion sensors of the phone for its own tracking.
  
 ---
  
 ## 📴 Offline mode
  
-In offline mode, the app will display cached tasks and schedules for the organizers and let them access the event's map. The AR layout will also be cached.
- 
-The app will also be able to load the event from a local file.
+The app works without a connection on what it loaded before. Firestore keeps what the app read on the phone (up to 250 MB), also after a restart, and offline a screen reads that copy at once. Data never loaded shows a message instead of an endless loading.
+
+Offline, these changes are kept on the phone: creating an event, editing an event, a task, a chat or the profile, creating, taking, giving back and marking done a task, kicking a member or changing a role, and sending a text message. They are sent in order as soon as the connection is back, also after a restart. An action is done again on the latest data of the server, only if it is still possible. An edit is sent only if nobody changed the same item meanwhile.
+
+The actions that need the server are greyed out offline and cannot be tapped: signing in or up, resetting a password, joining an event, the AR view, deleting an event, a task, a chat or a voice note, creating, editing and pinning an announcement, creating a chat, and anything that uploads a file (event image, profile picture, chat image, voice note). A short line under some of them says why.
+
+Not in the app yet: a banner on the screens saying the phone is offline, and telling the user when a change kept offline could not be sent.
  
 ---
  
