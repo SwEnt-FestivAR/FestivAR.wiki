@@ -65,7 +65,7 @@ Things that went wrong using those "tools" were that it's terrible at covering s
 I use both Github Copilot (from GitHub Student Developer Pack) and free Gemini. It has an AGENTS.md common with the group, and then the review checklist-skill from the bootcamp, that i fine tuned to be more in par with the course requirement
 
 For code:
-I use three instances of copilot when i'm asked to do a PR, One creates the code according to the requirements in agents.md, to which i add specific request or implementations choices from myself or the issue, the second one writes the tests for the functionality, and the third one review the code and the tests. I use the caveman skill to use less tokens. Whenever i run out of free copilot tokens, i cycle between accounts to get enough tokens
+I use three instances of copilot when i'm asked to do a PR, One creates the code according to the requirements in agents.md, to which i add specific request or implementations choices from myself or the issue, the second one writes the tests for the functionality, and the third one review the code and the tests. I use the caveman skill to use less tokens. Whenever i run out of free copilot tokens, i cycle between accounts to get enough tokens.
 To check what it wrote before opening a pull request, I read the code it creates, the tests added and the review done by the reviewer agent, and try the app on my phone if the change is visible.
 For Reviews:
 I read the code, note every problem that i find, test the app if the change is visible, then i ask copilot to review the code. I wrote the PRs description, comments and reviews myself for 7 sprints, then let copilot do all the work since it wasnt valued at all in the grades.
