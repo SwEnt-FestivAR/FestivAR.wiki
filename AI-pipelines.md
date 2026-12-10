@@ -31,7 +31,52 @@ Things that went wrong using those "tools" were that it's terrible at covering s
 <summary><b>Sami</b></summary>
 <br>
 
+I use **Claude Code** (mostly Sonnet 5.5) for plan, code, tests and pull request text. The agent does the typing, but **nothing leaves my machine without my explicit "go"**.
 
+```mermaid
+flowchart LR
+    A[📋 Issue] --> B[🌳 New worktree<br/>+ plan]
+    B --> C[🤖 Code<br/>+ tests]
+    C --> D[✅ Unit tests<br/>+ lint]
+    D -->|✋ my go| E[🎨 Format]
+    E --> F[👀 I review<br/>every commit]
+    F -->|✋ my go| G[📱 I run the<br/>instrumented tests]
+    G -->|✋ they passed| H[📝 Draft PR]
+    H --> I[🚀 Review<br/>and merge]
+```
+
+**🧰 What the agent gets before starting**
+- The issue and its acceptance criteria, `AGENTS.md`, `.github/skills/`.
+- My own skills: a pipeline (start → implement → fix bug → open PR → review → merge), six code quality rules, Android rules, and a FestivAR profile (commands, board, PR template).
+- The Figma frames of the current sprint before any screen change, and the notes in `festivar-obsidian/`.
+
+**🔍 How I check it before a pull request**
+- The agent runs `./gradlew check`, then reports the commits and what it verified.
+- I read the formatted commits and ask for changes until I'm satisfied.
+- I run `./gradlew connectedDebugAndroidTest` with the emulators, and try visible changes in the app.
+- **Testing the tests:** each one starts with a "Breaks if" KDoc. The agent breaks that production line, checks the test turns red, then restores it.
+
+**🧠 How I stay able to explain every line**
+- One issue, one purpose, one small PR. Anything I did not ask for or cannot explain is not added.
+- Small commits, tests apart from code, and I read them all. If something is unclear, I ask for an explanation before giving my go.
+- For reviews, the agent only prepares a pending review: I read it and submit it myself.
+
+**💥 What went wrong**
+On a storage rules change (#631), the CI failed twice on instrumented tests (a test method that did not return `Unit`, then emulator URLs being rejected): `./gradlew check` does not run them, so "green" on my machine meant little. Since then, instrumented tests must pass locally before a push, and it is a hard stop in the pipeline: the agent names the commit and the command, I run it, and it waits for "they passed".
+
+**♻️ Reusable rule** (paste it in your `AGENTS.local.md` or `CLAUDE.md`):
+
+```text
+Never push, open a PR, comment or merge without my explicit go for that exact content.
+Every new test has a KDoc starting with "Breaks if". Break the production code once,
+see the test turn red, then restore it.
+./gradlew check does not run instrumented tests: when androidTest or Firebase rules
+change, give me the commit SHA and the command, and wait until I say they passed.
+```
+
+<sub><details><summary>🥚</summary>
+Co-authored-by: Claude Sonnet 5.5, who also wrote this egg and waited for my go before hatching it.
+</details></sub>
 
 </details>
 
