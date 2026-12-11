@@ -73,7 +73,7 @@ Co-authored-by: Claude Sonnet 5.5, who also wrote this egg and waited for my go 
 <details>
 <summary><b>Salim</b></summary>
 <br>
-
+I use Claude code.
 ```mermaid
 flowchart TD
     A[📋 Issue] --> B{Do I know<br/>what to do?}
