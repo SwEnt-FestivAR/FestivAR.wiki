@@ -153,7 +153,21 @@ before moving on. At the end, run the widest test set possible, then format and 
 <summary><b>Youssef</b></summary>
 <br>
 
+I use **Claude Code** to write and to review, with one skill for each: `write-code` and `review-checklist`. The agent plans, codes and tests, but I own every line, so I have to be able to explain it.
 
+**Writing code.** The agent starts from the issue and its acceptance criteria, and checks the Figma frames before any screen change. It searches for something to reuse, then implements with MVVM and unit tests, each with a "Breaks if" KDoc. For the important tests, it breaks the production line once to see the test turn red. Then `ktfmtCheck` and `check` must be green, and a **fresh agent that did not write the code** reviews the diff, round after round, until nothing is blocking. I run the instrumented tests myself.
+
+**Reviewing.** The agent goes through the PR in risk order (description, scope, correctness, design, errors, tests, hygiene, docs, CI), and proves a missing test by breaking the code when it can run the tests. It prepares a review message and **pending** inline comments, including questions to the author, plus a private scorecard of what was and was not checked. I read it and submit it myself.
+
+**What stays mine.** The agent asks before committing, only pushes or opens a PR when I ask, always as a draft, and never force pushes. I review the commits before they are pushed.
+
+**Reusable rule** (for your `CLAUDE.md` or `AGENTS.local.md`):
+
+```text
+Before handing over, have a different agent review the diff, never the one
+that wrote it, and repeat with a new one until nothing is blocking.
+Never claim a check passed that you did not run.
+```
 
 </details>
 
