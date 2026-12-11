@@ -17,7 +17,7 @@
  
 FestivAR is an Android app to prepare and run an event with a team of volunteers.
 
-An organizer creates an event and shares its six character code. Volunteers join with the code, and each member has one role in the event. With the right role, members create tasks, take them and mark them done, publish announcements, talk in chats with text, images and voice notes, and attach a voice note to a task. A member deletes one of their own messages by holding it. The forms search a place by name, and a member who may edit a task can also pin it on a map. The map of an event shows the event and the pins of its tasks. Staff and the roles above them open an AR view: it finds the ground through the camera, and a tap on it anchors the layout of the event. Its structures (stages, tents, tables, bars, barriers) stand as boxes at their place, each with its name. With the right role, a member adds or deletes a structure from the AR view. The structures of an event are stored by area, each area with its own layout and anchor, and the AR view shows one area at a time.
+An organizer creates an event and shares its six character code. Volunteers join with the code, and each member has one role in the event. With the right role, members create tasks, take them and mark them done, publish announcements, talk in chats with text, images and voice notes, and attach a voice note to a task. A member deletes one of their own messages by holding it, and moves through a voice note while it plays. A member who may not delete an event can leave it. The forms search a place by name, and a member who may edit a task can also pin it on a map. The map of an event shows the event and the pins of its tasks. Staff and the roles above them open an AR view: it finds the ground through the camera, and a tap on it anchors the layout of the event. Its structures (stages, tents, tables, bars, barriers) stand as boxes at their place, each with its name. With the right role, a member adds or deletes a structure from the AR view. The structures of an event are stored by area, each area with its own layout and anchor, and the AR view shows one area at a time.
 
 Not in the app yet: placing the structures on the map, picking the place of an event on the map, choosing or creating an AR area on screen, and anchoring the AR layout with the GPS instead of a tap.
 
@@ -41,7 +41,7 @@ A screen reads its data when it opens or comes back to the front, and the screen
  
 ## 👥 Multi-user support
  
-A user signs in with a Google account, with an email and a password, or as a guest. A guest can join events but cannot create one.
+A user signs in with a Google account, with an email and a password, or as a guest. A guest can join events but cannot create one, and can turn the guest account into a full one from the profile.
 
 Every member of an event has one role there: visitor, staff, team lead, staff manager, admin or owner. Each role has the rights of the roles below it. A visitor reads the announcements, staff see and take tasks and open the chats and the AR view, a team lead creates tasks and announcements, a staff manager edits the event and changes roles, an admin removes members, and the owner can delete the event. The same user can be owner of one event and visitor of another.
 
