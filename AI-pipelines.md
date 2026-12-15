@@ -15,7 +15,7 @@ To check what it wrote before opening a pull request, I read the code it creates
 
 Things that went wrong using those "tools" were that it's terrible at covering specific lines I tell it to, it also always tries to co author as "Claude Sonnet" or "Claude Opus" for some reason, whenever I tell it to not do something (like not editing a specific part of a file that it doesn't need to edit) it still does. Another issue that's not really "something that went wrong" is that it makes working for this course about as fun as watching an ice cube placed on wood by 5°C weather melt.
 
-Here is the 'AGENTS.local.md':
+Here is the ```AGENTS.local.md```:
 ```
 # Personal / Local Agent Instructions
 
