@@ -15,6 +15,25 @@ To check what it wrote before opening a pull request, I read the code it creates
 
 Things that went wrong using those "tools" were that it's terrible at covering specific lines I tell it to, it also always tries to co author as "Claude Sonnet" or "Claude Opus" for some reason, whenever I tell it to not do something (like not editing a specific part of a file that it doesn't need to edit) it still does. Another issue that's not really "something that went wrong" is that it makes working for this course about as fun as watching an ice cube placed on wood by 5°C weather melt.
 
+Here is the 'AGENTS.local.md':
+```# Personal / Local Agent Instructions
+
+- **PR Reviews**: 
+  - Make your reviews following the format of PR #737's review:
+    - Always check for the way 737 was reviewed and do the same thing
+    - An overall comment using this template: Review_Template.md
+    - Always write at least 1 inline comment per function and per test directly on the PR diff lines (as actual GitHub inline review comments), following `file_review.md` and inline comment guidelines, rather than putting them into a single big issue comment.
+  - Do not run tests. the CI exists for that
+  - If Sonar reported issues, request to fix them
+  - publish inline comments as inline comments not in the review body, publish the in the same review as the filled template. do not make one review per comment
+- **PRs**: Always use the project's pull request template (`PR_Template.md`) for PR descriptions.
+- **Git**: Always ask the user before posting or putting anything (such as PR reviews, comments, or submissions).
+- **Unit Tests**: Only ever run unit tests on the modified tests/classes (e.g., using `--tests`), never run the entire unit test suite.
+- **Formatting**: Never run formatting commands or format checks (e.g., `ktfmtFormat`, `ktfmtCheck`).
+- **Co-author**: Always co-author as yourself, if you are Gemini, co-author as Gemini
+- After any change, give a commit message that follows given conventions (<=50 chars title), do not commit yourself unless stated otherwise
+```
+
 
 </details>
 
