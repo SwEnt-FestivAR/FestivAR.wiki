@@ -1,9 +1,12 @@
 <!-- Co-authored-by: Claude Sonnet 5.5 <noreply@anthropic.com> -->
-# Architecture diagram
+<p align="center">
+  <a href="https://swent-festivar.github.io/architecture-diagram/"><img src="https://raw.githubusercontent.com/SwEnt-FestivAR/.github/d3e5e2115826f56ae90abf732705da616f17810e/profile/banners/architecture.svg" alt="FestivAR architecture diagram: open the live diagram" width="100%"></a>
+</p>
 
-The current diagram is the **M3** one, an interactive site: [Architecture diagram ‐ M3](https://github.com/SwEnt-FestivAR/FestivAR/wiki/Architecture-diagram-%E2%80%90-M3).
+> [!TIP]
+> The current diagram is the **M3** one, an interactive site: [Architecture diagram ‐ M3](https://github.com/SwEnt-FestivAR/FestivAR/wiki/Architecture-diagram-%E2%80%90-M3).
 
-## Older versions
+## 🕰️ Older versions
 
 | Version | Page |
 |---|---|
