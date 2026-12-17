@@ -1,5 +1,5 @@
 <!-- Co-authored-by: Claude Sonnet 5.5 <noreply@anthropic.com> -->
-# Architecture diagram: 15-10-2026
+# Architecture diagram: M1 (15-10-2026)
 
 An old version. The current one is [M3](https://github.com/SwEnt-FestivAR/FestivAR/wiki/Architecture-diagram-%E2%80%90-M3); all the versions are listed in the [Architecture diagram](https://github.com/SwEnt-FestivAR/FestivAR/wiki/Architecture-Diagram) page.
 
