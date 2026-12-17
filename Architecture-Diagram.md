@@ -1,1 +1,12 @@
-[Architecture Diagram](https://excalidraw.com/#room=606e768d4c870ea6f464,k1uUX4YPe131MN107PbgxQ)
+<!-- Co-authored-by: Claude Sonnet 5.5 <noreply@anthropic.com> -->
+# Architecture diagram
+
+The current diagram is the **M3** one, an interactive site: [Architecture diagram ‐ M3](https://github.com/SwEnt-FestivAR/FestivAR/wiki/Architecture-diagram-%E2%80%90-M3).
+
+## Older versions
+
+| Version | Page |
+|---|---|
+| M2 (13-11-2026) | [Architecture diagram ‐ M2](https://github.com/SwEnt-FestivAR/FestivAR/wiki/Architecture-Diagram-%E2%80%90-M2-(13-11-26)) |
+| 15-10-2026 | [Architecture diagram ‐ 15-10-2026](https://github.com/SwEnt-FestivAR/FestivAR/wiki/Architecture-diagram-%E2%80%90-15-10-2026) |
+| S8 (too big to show on the README) | [Architecture diagram for S8](https://github.com/SwEnt-FestivAR/FestivAR/wiki/Architecture-diagram-for-S8-(too-big-to-show-clearly-on-README,-so-it-is-on-the-link)), which opens the [Excalidraw board](https://excalidraw.com/#room=606e768d4c870ea6f464,k1uUX4YPe131MN107PbgxQ) |

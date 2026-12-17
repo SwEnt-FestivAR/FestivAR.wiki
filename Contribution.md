@@ -1,3 +1,6 @@
+<!-- Co-authored-by: Claude Sonnet 5.5 <noreply@anthropic.com> -->
+# Contribution
+
 # Code Review
 Code reviews should follow these [guidelines](https://github.com/swent-epfl/public/blob/main/project/README.md#reviewing-code).
 Don't forget to delete branches after merging in main.
@@ -21,3 +24,11 @@ When creating an issue, make sure to clearly describe the issue and specify the 
 # Pull requests
 Follow the usual commit conventions, as seen in [class](https://drive.google.com/file/d/1JjXkOzGVbd-3MIclaial4zcmi67X0BMc/view).
 Add labels as done with issues.
+
+---
+
+# Templates
+
+- [Issue template](https://github.com/SwEnt-FestivAR/FestivAR/wiki/Issue-template)
+- [PR template](https://github.com/SwEnt-FestivAR/FestivAR/wiki/PR-template)
+- [Review template](https://github.com/SwEnt-FestivAR/FestivAR/wiki/Review-template)

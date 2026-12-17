@@ -1,3 +1,4 @@
+<!-- Co-authored-by: Claude Sonnet 5.5 <noreply@anthropic.com> -->
 <h1 align="center">🎪 FestivAR</h1>
  
 <p align="center"><b>Welcome to the FestivAR wiki!</b></p>
@@ -11,6 +12,24 @@
   <a href="#-figma">Figma</a>
 </p>
  
+
+## 🗺️ Where to find what
+
+| Page | What it holds |
+|---|---|
+| [Use conditions](https://github.com/SwEnt-FestivAR/FestivAR/wiki/Use-conditions) | The Help Center for the users of the app |
+| [Dashboard](https://github.com/SwEnt-FestivAR/FestivAR/wiki/Dashboard) | Contributors, PRs, reviews, milestones and trends |
+| [Preview](https://github.com/SwEnt-FestivAR/FestivAR/wiki/Preview) | The weekly demo: new and changed screens of every sprint |
+| [Demos](https://github.com/SwEnt-FestivAR/FestivAR/wiki/Demo) | The demos, week by week |
+| [Documentation](https://github.com/SwEnt-FestivAR/FestivAR/wiki/FestivAR-documentation) | The code, its dependencies and how each feature works |
+| [Architecture diagram](https://github.com/SwEnt-FestivAR/FestivAR/wiki/Architecture-Diagram) | The current diagram (M3) and the older versions |
+| [Contribution](https://github.com/SwEnt-FestivAR/FestivAR/wiki/Contribution) | Branch names, reviews, issues and PRs |
+| [AI pipelines](https://github.com/SwEnt-FestivAR/FestivAR/wiki/AI-pipelines) | How each member of the team uses AI |
+| [Link your screen to navigation](https://github.com/SwEnt-FestivAR/FestivAR/wiki/Link-your-screen-to-navigation) | A tutorial |
+| Templates | [Issue](https://github.com/SwEnt-FestivAR/FestivAR/wiki/Issue-template), [PR](https://github.com/SwEnt-FestivAR/FestivAR/wiki/PR-template), [Review](https://github.com/SwEnt-FestivAR/FestivAR/wiki/Review-template) |
+
+Every repository of the organization is on the [organization page](https://github.com/SwEnt-FestivAR).
+
 ---
  
 ## 🎯 Pitch
