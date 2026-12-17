@@ -1,5 +1,5 @@
 <!-- Co-authored-by: Claude Sonnet 5.5 <noreply@anthropic.com> -->
-<p align="center"><a href="https://github.com/SwEnt-FestivAR/FestivAR/wiki/Home"><img src="https://raw.githubusercontent.com/SwEnt-FestivAR/.github/d3e5e2115826f56ae90abf732705da616f17810e/profile/banners/festivar.svg" alt="FestivAR" width="100%"></a></p>
+## [🎪 FestivAR](https://github.com/SwEnt-FestivAR/FestivAR/wiki/Home)
 
 ### 🎪 Product
 - 🏠 [Home](https://github.com/SwEnt-FestivAR/FestivAR/wiki/Home)
