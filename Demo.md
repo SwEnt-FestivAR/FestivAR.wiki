@@ -1,5 +1,6 @@
+<!-- Co-authored-by: Claude Sonnet 5.5 <noreply@anthropic.com> -->
 <p align="center">
   <a href="https://swent-festivar.github.io/demos/">
-    <img src="https://capsule-render.vercel.app/api?type=soft&height=200&color=0:111311,100:2d3a12&text=FestivAR%20demos&fontColor=e4f76b&fontSize=54&fontAlignY=40&desc=Le%20d%C3%A9roul%C3%A9%20des%20d%C3%A9mos%2C%20semaine%20par%20semaine%20%E2%86%92&descSize=18&descAlignY=65&animation=fadeIn" alt="Ouvrir le site des démos FestivAR" width="100%">
+    <img src="https://raw.githubusercontent.com/SwEnt-FestivAR/.github/d3e5e2115826f56ae90abf732705da616f17810e/profile/banners/demos.svg" alt="FestivAR demos: open the site" width="100%">
   </a>
 </p>
