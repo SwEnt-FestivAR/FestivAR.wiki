@@ -16,7 +16,6 @@
 ### 🏗️ Architecture
 
 <a href="https://github.com/SwEnt-FestivAR/FestivAR/wiki/Architecture-Diagram"><img src="https://raw.githubusercontent.com/SwEnt-FestivAR/.github/695759fa59c2d66860ffc2707ceca11ff199d8bb/profile/sidebar/architecture.svg" alt="Architecture diagram" width="100%"></a><br>
-<a href="https://github.com/SwEnt-FestivAR/FestivAR/wiki/Architecture-diagram-%E2%80%90-M3"><img src="https://raw.githubusercontent.com/SwEnt-FestivAR/.github/695759fa59c2d66860ffc2707ceca11ff199d8bb/profile/sidebar/m3.svg" alt="M3 (current)" width="100%"></a><br>
 
 ### 👥 Team
 
