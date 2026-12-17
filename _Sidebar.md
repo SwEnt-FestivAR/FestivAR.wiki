@@ -1,7 +1,7 @@
 <!-- Co-authored-by: Claude Sonnet 5.5 <noreply@anthropic.com> -->
 ## [🎪 FestivAR](https://github.com/SwEnt-FestivAR/FestivAR/wiki/Home)
 
-### 🎪 Product
+### 📱 Product
 - 🏠 [Home](https://github.com/SwEnt-FestivAR/FestivAR/wiki/Home)
 - 🛟 [Use conditions](https://github.com/SwEnt-FestivAR/FestivAR/wiki/Use-conditions)
 
